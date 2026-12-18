@@ -1,8 +1,8 @@
-Commit: `COMMIT_SHA`
+Commit: `bf916a1c78de55b1c56c75c61f419c9a0607d02c`
 
 # Engineers don't check their own spreadsheets: why an agent's self-check failed on PLE
 
-**Project links:** REPO_URL
+**Project links:** https://github.com/xiehuanyi/ple-thin-harness
 
 ## The story in one paragraph
 
