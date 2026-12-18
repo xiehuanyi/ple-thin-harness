@@ -1,0 +1,5 @@
+node_modules/
+__pycache__/
+*.env
+local.env
+writeup/fig/*.html
