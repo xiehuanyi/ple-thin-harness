@@ -1,4 +1,4 @@
-Commit: `bf916a1c78de55b1c56c75c61f419c9a0607d02c`
+Commit: `1c1972aa9ee6eb9ac65bd98c5bf349ee0f12bba6`
 
 # Engineers don't check their own spreadsheets: why an agent's self-check failed on PLE
 
