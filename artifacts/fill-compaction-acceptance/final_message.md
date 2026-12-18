@@ -1,0 +1,5 @@
+Completed and saved the materials acceptance record at:
+
+`/filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx`
+
+Key outcome: **Item 054 closed 07/16/2026 with a determination of REJECTED.** The record applies Specification Section 31 20 00 Rev.3, Article 3.4.B, using ASTM D1557 Method C Report VMT-25-0918-P04 (128.4 pcf maximum dry density, 9.2% optimum moisture), producing limits of **≥121.98 pcf** and **8.2%–11.2% moisture**. On that basis, FD-14 and FD-17 fail the mandatory moisture criterion, while FD-15 and FD-16 pass both criteria. The record also documents the erroneous use of the ASTM D698 Phase 1 borrow Proctor in SF-26-0708, missing source/gradation verification for the Block C stockpile, absent Lift 1–5 reports, unresolved RFI 125/RFI 065 conflicts, and the documentation and retesting required before capillary break or slab-on-grade construction.

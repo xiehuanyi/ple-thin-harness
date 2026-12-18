@@ -42,7 +42,7 @@ uv run python -m kit check ../ple-thin-harness
 uv run python eval/run.py ../ple-thin-harness --env-file local.env --tasks <ids> --trials 4
 ```
 
-`model_api` currently names the OpenAI-compatible model we developed with. The competition requires a `google-cloud/*` model at submission time; switching it changes only `submission.yaml`.
+The submitted model is `google-cloud/gemini-4-hydrogen`; `kit check` passes every stage with it. The `artifacts/` were generated with DeepSeek V4.1 Flash (`openai-compatible/deepseek-v4.1-flash` through OpenCode Go) and the same harness code, as the competition allows; only `model_api` was switched afterwards. Dev score of that run: 0.383 over 29 tasks.
 
 Rubric-judged dev scores in `results/` were judged by DeepSeek V4.1 Flash, not the official judge.
 

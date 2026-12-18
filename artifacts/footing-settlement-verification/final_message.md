@@ -1,0 +1,3 @@
+Delivered `/filesystem/Thelbridge_Verification_Memo_Item051_BlockC.docx`.
+
+The memo uses the required template sections and is issued from Rahul Nimkar to Adrian Vance, copied to Rachel Marlbeck. It records the documents reviewed, the governing basis, the recomputed long-term consolidation settlement (5.42 in; total 6.32 in against the 1.0 in tolerance), the monitoring correlation (0.61 in at 06/26/2026, increasing rate), the record conflicts, and the disposition: **NOT VERIFIED — Item 051 remains Open**, with the revised sealed CB-GEO-007 and EOR written disposition required before closure.

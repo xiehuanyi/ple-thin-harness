@@ -129,3 +129,10 @@ This suggests three generic changes, which we have not yet tested:
 - **Two of 29 tasks never ran** because their environments did not build within the time limit on our machine. They count as 0 in 29-task means.
 
 Per-task scores for all seven runs, the summary script and the figure source are in the repository.
+
+## 8. The submitted entry
+
+- **Harness:** this repository at the commit above, with the coverage protocol on (`COVERAGE_AUDIT=1`) and the feasibility protocol off, since it showed no effect.
+- **Model:** `google-cloud/gemini-4-hydrogen`. As the competition allows, the `artifacts/` were generated with DeepSeek V4.1 Flash through the same harness code, and `model_api` was switched afterwards. Only the model changed.
+- **Hydrogen check:** `kit check` passes every stage with Hydrogen. Calling it through Gemini's OpenAI-compatible endpoint failed on the second tool call because thought signatures were dropped, so the harness uses the native Gemini API.
+- **Artifacts run:** all 29 dev tasks, mean score 0.383 (DeepSeek judge). The environment that never built in our experiments was built ahead of time for this run. Two tasks stopped mid-run without a deliverable and were rerun once; one (`data-center-site-model`, a 0 in every run) still produced none.

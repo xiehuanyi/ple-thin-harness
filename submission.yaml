@@ -13,8 +13,7 @@
 # limitations under the License.
 
 name: ple-thin-harness
-model_api: openai-compatible/deepseek-v4.1-flash
-model_base_url: https://opencode.ai/inference/go/openai/v1
+model_api: google-cloud/gemini-4-hydrogen
 install: >-
   npm ci --prefix {src} --no-fund --no-audit
   && uv venv --python 3.12 /opt/harness/venv
