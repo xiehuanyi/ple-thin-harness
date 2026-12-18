@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-name: ple-pi
+name: ple-thin-harness
 model_api: openai-compatible/deepseek-v4.1-flash
 model_base_url: https://opencode.ai/inference/go/openai/v1
 install: >-
@@ -20,3 +20,5 @@ install: >-
   && uv venv --python 3.12 /opt/harness/venv
   && uv pip install --python /opt/harness/venv/bin/python -r {src}/requirements.txt
 serve: /opt/harness/venv/bin/python {src}/serve.py
+env:
+  COVERAGE_AUDIT: "1"

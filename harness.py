@@ -99,6 +99,25 @@ MODEL_SPECS = {
         "contextWindow": 256000,
         "maxTokens": 32000,
     },
+    # Gemini 4 models take a discrete reasoning level (low, medium, high) and
+    # reject token budgets, which pi 1.1.0 sends on the native Gemini API for
+    # model ids it does not recognise. They are called through the
+    # OpenAI-compatible route instead, where pi sends `reasoning_effort`.
+    "gemini-4-hydrogen": {
+        "input": ["text", "image"],
+        "contextWindow": 1048576,
+        "maxTokens": 65536,
+        "reasoning": True,
+        "thinkingLevelMap": {
+            "minimal": "low", "low": "low", "medium": "medium",
+            "high": "high", "xhigh": "high", "max": "high",
+        },
+        "compat": {
+            "supportsStore": False,
+            "supportsDeveloperRole": False,
+            "maxTokensField": "max_tokens",
+        },
+    },
 }
 NOTE = (
     "You are working on an engineering task. Your tools act on the task's Linux"
@@ -186,7 +205,9 @@ def provider() -> tuple[str, dict[str, Any]]:
         "apiKey": "$ANTHROPIC_API_KEY",
         "compat": COMPAT,
     }
-  if os.environ.get("GOOGLE_GEMINI_BASE_URL"):
+  if os.environ.get("GOOGLE_GEMINI_BASE_URL") and not os.environ.get(
+      "MODEL_NAME", ""
+  ).startswith("gemini-4"):
     return "google", {
         "baseUrl": os.environ["GOOGLE_GEMINI_BASE_URL"] + "/v1beta",
         "api": "google-generative-ai",
