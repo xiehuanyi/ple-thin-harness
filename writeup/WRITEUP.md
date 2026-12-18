@@ -1,6 +1,6 @@
 Commit: `1c1972aa9ee6eb9ac65bd98c5bf349ee0f12bba6`
 
-# Engineers don't check their own spreadsheets: why an agent's self-check failed on PLE
+# Engineers don't check their own spreadsheets: why an agent's self-check failed
 
 **Project links:** https://github.com/xiehuanyi/ple-thin-harness
 
